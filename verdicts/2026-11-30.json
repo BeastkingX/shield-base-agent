@@ -1,5 +1,35 @@
 [
   {
+    "scannedAt": "2026-11-30T21:20:36.893Z",
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "label": "vitalik.eth (EIP-7702)",
+    "targetType": "wallet",
+    "verdict": "CAUTION",
+    "receiptId": "shield_62c1259d26f25f5471b5",
+    "receiptHash": "0x62c1259d26f25f5471b567913931c030ad73b07801362bb38bd8226d09827507",
+    "blockNumber": "64416304"
+  },
+  {
+    "scannedAt": "2026-11-30T21:20:36.639Z",
+    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "label": "Circle USDC Proxy",
+    "targetType": "contract",
+    "verdict": "INSUFFICIENT DATA",
+    "receiptId": "shield_313ba422dd28102524a8",
+    "receiptHash": "0x313ba422dd28102524a850ff9724a737c3f7a5031bcc0712b2b25ab7bb1c53a9",
+    "blockNumber": "64416304"
+  },
+  {
+    "scannedAt": "2026-11-30T21:20:36.245Z",
+    "address": "0x4200000000000000000000000000000000000006",
+    "label": "Base WETH9 Predeploy",
+    "targetType": "contract",
+    "verdict": "INSUFFICIENT DATA",
+    "receiptId": "shield_0dffce32c755e1aac371",
+    "receiptHash": "0x0dffce32c755e1aac3715e37f3c9b50fcf52cf7f26583981762cc8691dd3931b",
+    "blockNumber": "64416304"
+  },
+  {
     "scannedAt": "2026-11-30T08:04:29.297Z",
     "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
     "label": "vitalik.eth (EIP-7702)",
