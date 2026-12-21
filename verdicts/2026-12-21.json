@@ -1,5 +1,15 @@
 [
   {
+    "scannedAt": "2026-12-21T07:16:50.000Z",
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "label": "vitalik.eth (EIP-7702)",
+    "targetType": "wallet",
+    "verdict": "CAUTION",
+    "receiptId": "shield_da4251ade7d5ea9000c5",
+    "receiptHash": "0xda4251ade7d5ea9000c5fbd4d35965e8007aa41a6f324ed2ed3432fbc0b4ff90",
+    "blockNumber": "73235172"
+  },
+  {
     "scannedAt": "2026-12-21T01:13:57.649Z",
     "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
     "label": "vitalik.eth (EIP-7702)",
