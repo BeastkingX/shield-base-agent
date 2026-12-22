@@ -1,5 +1,25 @@
 [
   {
+    "scannedAt": "2026-12-22T15:50:10.181Z",
+    "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
+    "label": "vitalik.eth (EIP-7702)",
+    "targetType": "wallet",
+    "verdict": "CAUTION",
+    "receiptId": "shield_4ebd85bc8bd215b8d28e",
+    "receiptHash": "0x4ebd85bc8bd215b8d28e0f7e2fae018f9a8dedc33555e6ee8bb5c4af065dab6f",
+    "blockNumber": "73821171"
+  },
+  {
+    "scannedAt": "2026-12-22T15:50:09.952Z",
+    "address": "0x833589fCD6eDb6E08f4c7C32D4f71b54bdA02913",
+    "label": "Circle USDC Proxy",
+    "targetType": "contract",
+    "verdict": "INSUFFICIENT DATA",
+    "receiptId": "shield_6fc4f01cd713995debba",
+    "receiptHash": "0x6fc4f01cd713995debbabe26eb672c6fdf012e3ee913788dca81cd4ff7c6461c",
+    "blockNumber": "73821171"
+  },
+  {
     "scannedAt": "2026-12-22T07:30:42.306Z",
     "address": "0xd8dA6BF26964aF9D7eEd9e03E53415D37aA96045",
     "label": "vitalik.eth (EIP-7702)",
